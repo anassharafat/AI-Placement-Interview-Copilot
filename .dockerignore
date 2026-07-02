@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.git
+.github
+*.db
+faiss_index/
+app.log
+placement_copilot.log
+.idea/
+.vscode/
+venv/

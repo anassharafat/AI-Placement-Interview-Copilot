@@ -1,0 +1,171 @@
+/* Import modern typography from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* Global Font Settings */
+html, body, [class*="css"] {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Premium Card (Glassmorphic look) */
+.premium-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.04);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Dark Mode Override Support */
+@media (prefers-color-scheme: dark) {
+    .premium-card {
+        background: rgba(15, 23, 42, 0.5);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    }
+    .premium-card:hover {
+        background: rgba(15, 23, 42, 0.65);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.3);
+    }
+}
+
+/* Header Gradient Accents */
+.gradient-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #10b981 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+@media (prefers-color-scheme: dark) {
+    .gradient-header {
+        background: linear-gradient(135deg, #60a5fa 0%, #34d399 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 700;
+    }
+}
+
+/* Grid Metrics Container */
+.metrics-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.metric-item {
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+    padding: 10px;
+    border-right: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.metric-item:last-child {
+    border-right: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    .metric-item {
+        border-right: 1px solid rgba(255, 255, 255, 0.06);
+    }
+}
+
+.metric-number {
+    font-size: 26px;
+    font-weight: 700;
+    color: #3b82f6;
+}
+
+.metric-label {
+    font-size: 11px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-top: 4px;
+}
+
+/* Custom Interactive Timeline Item */
+.timeline-card {
+    border-left: 3px solid #3b82f6;
+    padding-left: 20px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.timeline-card::before {
+    content: '';
+    width: 14px;
+    height: 14px;
+    background-color: #3b82f6;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    left: -9px;
+    top: 5px;
+}
+
+@media (prefers-color-scheme: dark) {
+    .timeline-card::before {
+        border: 3px solid #0f172a;
+    }
+}
+
+.timeline-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 4px;
+}
+
+@media (prefers-color-scheme: dark) {
+    .timeline-title {
+        color: #f1f5f9;
+    }
+}
+
+.timeline-time {
+    font-size: 11px;
+    color: #3b82f6;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.timeline-content {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 6px;
+}
+
+/* Custom Button Styling classes overrides for visual consistency */
+div.stButton > button {
+    background-color: #3b82f6 !important;
+    color: white !important;
+    border-radius: 10px !important;
+    border: none !important;
+    padding: 8px 24px !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+}
+
+div.stButton > button:hover {
+    background-color: #2563eb !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3) !important;
+}
+
+div.stButton > button:active {
+    transform: translateY(0px) !important;
+}
